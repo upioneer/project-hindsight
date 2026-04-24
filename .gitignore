@@ -1,0 +1,15 @@
+# Allow specific mandatory files
+!readme.md
+!license.md
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Project generated/maintained files
+/project artifacts/
+/.agent/
+/.vscode/
+/node_modules/
+/.npm/
+.env
